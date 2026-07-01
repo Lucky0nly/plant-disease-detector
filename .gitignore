@@ -1,0 +1,31 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Outputs
+outputs/models/
+outputs/logs/
+outputs/plots/
+outputs/predictions/
+
+# Ignore full datasets
+dataset/raw/
+dataset/processed/
+
+# Keep sample dataset
+!dataset/sample/
+
+# OS
+.DS_Store
+Thumbs.db
