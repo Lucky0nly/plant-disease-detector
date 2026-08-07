@@ -94,6 +94,12 @@ Place your raw images into `dataset/raw/` following the folder structure above.
 | 04 | `04_model_training.ipynb` | Train the model |
 | 05 | `05_evaluation.ipynb` | Evaluate on test set |
 
+### 7. Run Inference (Test on a Single Image)
+Once the model is trained (or if you downloaded the pre-trained weights), you can test it on any individual image using the demo script:
+```bash
+python demo.py path/to/your/image.jpg
+```
+
 ---
 
 ## 🧠 Model Architecture
