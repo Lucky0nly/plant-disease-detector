@@ -1,4 +1,4 @@
 {
-    "test_accuracy": 0.9676714722586283,
-    "best_val_accuracy": 0.9642857142857143
+    "test_accuracy": 0.9707295762341633,
+    "best_val_accuracy": 0.9663265306122449
 }
